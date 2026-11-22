@@ -127,7 +127,8 @@
 | ADE-115 | Cindy | Open-source AI agent client (Apache-2.0) bringing Claude Code/Codex/Pi harnesses together in one place, Multi-agent crew with per-role harness + model routing, Switch harness with task history/memory/skills kept, Desktop + phone with remote desktop access, Skill/plugin marketplace + MCP, Worktrees & checkpoints, BYOK/subscriptions or optional managed credits, macOS/Win/Linux/iOS/Android | [cindy.app](https://cindy.app/) | ✅ Active | 14 Nov 2026 |
 | ADE-116 | CrommaCode | Free desktop terminal built around real CLI agents (Claude Code/Codex/Gemini CLI/Cursor CLI/OpenCode), Auto-detects CLIs and installs hooks, Live file tree + Git map + traces of every tool call, Game View playback (5 modes), Subagents with tags/colors, Bees parallel workers on own worktrees (BYOK via local gateway), Local-first, macOS/Win/Linux | [cromma.ai/code](https://cromma.ai/code) | ✅ Active | 14 Nov 2026 |
 | ADE-117 | Orchestrator.inc | Desktop app running Claude Code/Codex and 36 other coding agents in parallel, Each agent in its own git worktree, Orchestrator agent that splits work across workers, Kanban board following every PR through CI and review, CI failures sent back to the agent, iPhone/iPad/Android companion apps, Open source (Apache-2.0), macOS/Win/Linux | [orchestrator.inc](https://orchestrator.inc/) | ✅ Active | 15 Nov 2026 |
+| ADE-118 | Oh | Ontology-driven agent memory framework (MIT, open source), Typed entities/relations/claims/evidence with full history, Citation round-trip and correctable memories, CLI + TypeScript SDK + agent skill on one local SQLite file, App-side review gate for agent memories, Local-first, LongMemEval-S 88.87% | [oh.computer](https://oh.computer/) | ✅ Active | 22 Nov 2026 |
 
 ---
 
-*Total: 117 ADE*
+*Total: 118 ADE*
