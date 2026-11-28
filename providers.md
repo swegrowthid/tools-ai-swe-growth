@@ -200,6 +200,8 @@
 | P-190 | Microsoft Foundry | ✅ | ❌ | $0 (pay-as-you-go) | [azure.microsoft.com](https://azure.microsoft.com/en-us/products/ai-foundry/) | ✅ Active | 18 Nov 2026 |
 | P-191 | Foundry Local | ❌ | ❌ | $0 (Free local) | [foundrylocal.ai](https://www.foundrylocal.ai/) | ✅ Active | 18 Nov 2026 |
 | P-192 | AbliteratedLLM | ✅ | ❌ | $5 (top up) | [abliteratedllm.dev](https://abliteratedllm.dev/) | ✅ Active | 14 Nov 2026 |
+| P-193 | OpenKodo | ✅ | ✅ | $9.9/mo (Go, up to $100 usage) | [openkodo.dev](https://openkodo.dev/) | ✅ Active | 28 Nov 2026 |
+| P-194 | Tera Router | ❌ | ❌ | $0 (self-hosted, BYOK) | [terarouter.xyz](https://terarouter.xyz/) | ✅ Active | 28 Nov 2026 |
 
 ---
 
@@ -215,4 +217,4 @@
 
 ---
 
-*Total: 190 Providers*
+*Total: 192 Providers*
