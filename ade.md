@@ -128,7 +128,8 @@
 | ADE-116 | CrommaCode | Free desktop terminal built around real CLI agents (Claude Code/Codex/Gemini CLI/Cursor CLI/OpenCode), Auto-detects CLIs and installs hooks, Live file tree + Git map + traces of every tool call, Game View playback (5 modes), Subagents with tags/colors, Bees parallel workers on own worktrees (BYOK via local gateway), Local-first, macOS/Win/Linux | [cromma.ai/code](https://cromma.ai/code) | ✅ Active | 14 Nov 2026 |
 | ADE-117 | Orchestrator.inc | Desktop app running Claude Code/Codex and 36 other coding agents in parallel, Each agent in its own git worktree, Orchestrator agent that splits work across workers, Kanban board following every PR through CI and review, CI failures sent back to the agent, iPhone/iPad/Android companion apps, Open source (Apache-2.0), macOS/Win/Linux | [orchestrator.inc](https://orchestrator.inc/) | ✅ Active | 15 Nov 2026 |
 | ADE-118 | Oh | Ontology-driven agent memory framework (MIT, open source), Typed entities/relations/claims/evidence with full history, Citation round-trip and correctable memories, CLI + TypeScript SDK + agent skill on one local SQLite file, App-side review gate for agent memories, Local-first, LongMemEval-S 88.87% | [oh.computer](https://oh.computer/) | ✅ Active | 22 Nov 2026 |
+| ADE-119 | Muxflow | Remote-first tmux IDE for coding agents (Claude Code/Codex/Pi) on local and SSH hosts, Sessions stay in tmux on the host, Desktop + Android notifications when an agent needs input or finishes, Voice replies from the phone, Screenshot paste over SSH, Multi-host, Files/Git/Ports, Native GPUI desktop, Open source (MIT), macOS/Linux/Android | [gal064.github.io/muxflow](https://gal064.github.io/muxflow/) | ✅ Active | 02 Dec 2026 |
 
 ---
 
-*Total: 118 ADE*
+*Total: 119 ADE*
