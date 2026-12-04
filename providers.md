@@ -202,6 +202,7 @@
 | P-192 | AbliteratedLLM | ✅ | ❌ | $5 (top up) | [abliteratedllm.dev](https://abliteratedllm.dev/) | ✅ Active | 14 Nov 2026 |
 | P-193 | OpenKodo | ✅ | ✅ | $9.9/mo (Go, up to $100 usage) | [openkodo.dev](https://openkodo.dev/) | ✅ Active | 28 Nov 2026 |
 | P-194 | Tera Router | ❌ | ❌ | $0 (self-hosted, BYOK) | [terarouter.xyz](https://terarouter.xyz/) | ✅ Active | 28 Nov 2026 |
+| P-195 | MartLLM | ✅ | ❌ | $5 (min credit) | [martllm.com](https://martllm.com/) | ✅ Active | 04 Dec 2026 |
 
 ---
 
@@ -217,4 +218,4 @@
 
 ---
 
-*Total: 192 Providers*
+*Total: 193 Providers*
