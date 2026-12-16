@@ -76,7 +76,8 @@
 | CA-064 | Unharnessed | [unharnessed.dev](https://unharnessed.dev/) | ✅ Active | 16 Nov 2026 |
 | CA-065 | DreamCoder | [dreamcoder.ai](https://www.dreamcoder.ai/) | ✅ Active | 21 Nov 2026 |
 | CA-066 | nanocode | [nanocode.xyz](https://nanocode.xyz/) | ✅ Active | 16 Dec 2026 |
+| CA-067 | Oh My Hermes (OMH) | [omher.app](https://omher.app/) | ✅ Active | 16 Dec 2026 |
 
 ---
 
-*Total: 66 Coding Agents*
+*Total: 67 Coding Agents*
