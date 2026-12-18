@@ -204,6 +204,7 @@
 | P-194 | Tera Router | ❌ | ❌ | $0 (self-hosted, BYOK) | [terarouter.xyz](https://terarouter.xyz/) | ✅ Active | 28 Nov 2026 |
 | P-195 | MartLLM | ✅ | ❌ | $5 (min credit) | [martllm.com](https://martllm.com/) | ✅ Active | 04 Dec 2026 |
 | P-196 | AnyRouter | ✅ | ✅ | $2/mo (Go, includes $4 credit) | [anyrouter.dev](https://anyrouter.dev/) | ✅ Active | 14 Dec 2026 |
+| P-197 | Blackfrost_AI | ✅ | ✅ | $10 (min top up) | [blackfrostai.com](https://blackfrostai.com/) | ✅ Active | 18 Dec 2026 |
 
 ---
 
@@ -219,4 +220,4 @@
 
 ---
 
-*Total: 194 Providers*
+*Total: 195 Providers*
