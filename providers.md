@@ -205,6 +205,7 @@
 | P-195 | MartLLM | ✅ | ❌ | $5 (min credit) | [martllm.com](https://martllm.com/) | ✅ Active | 04 Dec 2026 |
 | P-196 | AnyRouter | ✅ | ✅ | $2/mo (Go, includes $4 credit) | [anyrouter.dev](https://anyrouter.dev/) | ✅ Active | 14 Dec 2026 |
 | P-197 | Blackfrost_AI | ✅ | ✅ | $10 (min top up) | [blackfrostai.com](https://blackfrostai.com/) | ✅ Active | 18 Dec 2026 |
+| P-198 | Lithos AI | ✅ | ❌ | $0 (pay-as-you-go) | [lithosai.com](https://www.lithosai.com/) | ✅ Active | 18 Dec 2026 |
 
 ---
 
@@ -220,4 +221,4 @@
 
 ---
 
-*Total: 195 Providers*
+*Total: 196 Providers*
