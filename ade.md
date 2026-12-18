@@ -131,7 +131,8 @@
 | ADE-119 | Infinitary | Open-source AI studio (MIT) by the creator of firstmate, One first mate orchestrates a crew of parallel crewmates each on its own branch, Decisions come back as cards, Proven changes (tests + independent review) before merge, BYO subscriptions (Claude Code/Codex/ChatGPT/Grok/Copilot/Kimi Code/OpenRouter/Bedrock), Intelligent model routing, iPhone/iPad app, macOS/Win/Linux | [getinfinitary.com](https://getinfinitary.com/) | ✅ Active | 13 Dec 2026 |
 | ADE-120 | Muxflow | Remote-first tmux IDE for coding agents (Claude Code/Codex/Pi) on local and SSH hosts, Sessions stay in tmux on the host, Desktop + Android notifications when an agent needs input or finishes, Voice replies from the phone, Screenshot paste over SSH, Multi-host, Files/Git/Ports, Native GPUI desktop, Open source (MIT), macOS/Linux/Android | [gal064.github.io/muxflow](https://gal064.github.io/muxflow/) | ✅ Active | 02 Dec 2026 |
 | ADE-121 | Zoes | Open-source agent workspace (MIT, Rust/GPUI + Go daemon), Runs 14 CLI agents (Claude Code/Codex/Cursor/Grok/OpenCode/Pi/omp/fx/Hermes/Antigravity/Copilot/Kimi/Cline/Mistral Vibe) side by side, Session per git worktree, Board tickets agents pick up, MCP delegation + agent handoff across machines, iPhone/iPad approvals over Tailscale, Scheduled automations keep running with window closed, CLI, No account/cloud, macOS/Win/Linux | [zoes.dev](https://zoes.dev/) | ✅ Active | 18 Dec 2026 |
+| ADE-122 | Orkas | Local-first desktop AI workspace, Commander delegates tasks across built-in agents and CLI coding assistants, Claude Code and Codex integrations, Project context and artifacts, macOS/Windows | [orkas.ai](https://orkas.ai/?source=gh_swegrowth) | ✅ Active | 19 Dec 2026 |
 
 ---
 
-*Total: 121 ADE*
+*Total: 122 ADE*
