@@ -13,7 +13,7 @@
 |----|---------------------|----------------|------|
 | P | Providers | 194 | [providers.md](providers.md) |
 | CA | Coding Agents | 68 | [codingagents.md](codingagents.md) |
-| ADE | AI Dev Environment | 120 | [ade.md](ade.md) |
+| ADE | AI Dev Environment | 121 | [ade.md](ade.md) |
 
 ---
 
@@ -94,4 +94,4 @@ Aturan:
 
 ---
 
-*Last Update / Pembaruan Terakhir: 17 December 2026, 14:02 WIB (GMT+7)*
+*Last Update / Pembaruan Terakhir: 18 December 2026, 14:16 WIB (GMT+7)*
