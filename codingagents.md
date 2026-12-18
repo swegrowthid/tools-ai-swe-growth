@@ -78,7 +78,8 @@
 | CA-066 | nanocode | [nanocode.xyz](https://nanocode.xyz/) | ✅ Active | 16 Dec 2026 |
 | CA-067 | Oh My Hermes (OMH) | [omher.app](https://omher.app/) | ✅ Active | 16 Dec 2026 |
 | CA-068 | CCode | [ccode.si](https://ccode.si/) | ✅ Active | 17 Dec 2026 |
+| CA-069 | Pikachu | [github.com/govijr/Pikachu](https://github.com/govijr/Pikachu/) | ✅ Active | 18 Dec 2026 |
 
 ---
 
-*Total: 68 Coding Agents*
+*Total: 69 Coding Agents*
