@@ -208,6 +208,7 @@
 | P-198 | Lithos AI | ✅ | ❌ | $0 (pay-as-you-go) | [lithosai.com](https://www.lithosai.com/) | ✅ Active | 18 Dec 2026 |
 | P-199 | OpenUncensored | ✅ | ❌ | $5 (credits) | [openuncensored.com](https://openuncensored.com/) | ✅ Active | 18 Dec 2026 |
 | P-200 | NodeHelix | ✅ | ❌ | $0 (pay-as-you-go) | [nodehelix.io](https://nodehelix.io/models) | ✅ Active | 18 Dec 2026 |
+| P-201 | Koma | ✅ | ❌ | $0 (pay-as-you-go, IDR) | [koma.run](https://koma.run/preview/model) | ✅ Active | 21 Dec 2026 |
 
 ---
 
@@ -223,4 +224,4 @@
 
 ---
 
-*Total: 198 Providers*
+*Total: 199 Providers*
