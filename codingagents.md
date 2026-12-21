@@ -79,7 +79,10 @@
 | CA-067 | Oh My Hermes (OMH) | [omher.app](https://omher.app/) | ✅ Active | 16 Dec 2026 |
 | CA-068 | CCode | [ccode.si](https://ccode.si/) | ✅ Active | 17 Dec 2026 |
 | CA-069 | Pikachu | [github.com/govijr/Pikachu](https://github.com/govijr/Pikachu/) | ✅ Active | 18 Dec 2026 |
+| CA-070 | Zaly | [zaly.dev](https://zaly.dev/) | ✅ Active | 20 Dec 2026 |
+| CA-071 | Perplexity for Engineering | [perplexity.ai](https://www.perplexity.ai/hub/solutions/engineering) | ✅ Active | 21 Dec 2026 |
+| CA-072 | BraveBot | [github.com/brave/bravebot](https://github.com/brave/bravebot) | ✅ Active | 21 Dec 2026 |
 
 ---
 
-*Total: 69 Coding Agents*
+*Total: 72 Coding Agents*
