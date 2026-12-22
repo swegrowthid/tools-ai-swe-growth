@@ -83,7 +83,8 @@
 | CA-071 | Perplexity for Engineering | [perplexity.ai](https://www.perplexity.ai/hub/solutions/engineering) | ✅ Active | 21 Dec 2026 |
 | CA-072 | BraveBot | [github.com/brave/bravebot](https://github.com/brave/bravebot) | ✅ Active | 21 Dec 2026 |
 | CA-073 | n8n Werk | [github.com/n8n-io/werk](https://github.com/n8n-io/werk) | ✅ Active | 21 Dec 2026 |
+| CA-074 | Metaphor | [withmetaphor.com](https://withmetaphor.com/) | ✅ Active | 22 Dec 2026 |
 
 ---
 
-*Total: 73 Coding Agents*
+*Total: 74 Coding Agents*
