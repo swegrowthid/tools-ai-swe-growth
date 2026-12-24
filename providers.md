@@ -211,6 +211,7 @@
 | P-201 | Koma | ✅ | ❌ | $0 (pay-as-you-go, IDR) | [koma.run](https://koma.run/preview/model) | ✅ Active | 21 Dec 2026 |
 | P-202 | Outrun AI | ✅ | ❌ | $5 (min top up, USD) | [outrun.to](https://outrun.to) | ✅ Active | 21 Dec 2026 |
 | P-203 | Panggil | ✅ | ❌ | Rp0 (saldo IDR, bonus Rp1.000 akun baru) | [panggil.net](https://panggil.net/id/) | ✅ Active | 24 Dec 2026 |
+| P-204 | OpenDesign | ✅ | ✅ | $8/mo (Go, up to $220 credits) | [open-design.ai](https://open-design.ai/) | ✅ Active | 24 Dec 2026 |
 
 ---
 
@@ -226,4 +227,4 @@
 
 ---
 
-*Total: 201 Providers*
+*Total: 202 Providers*
