@@ -213,6 +213,7 @@
 | P-203 | Panggil | ✅ | ❌ | Rp0 (saldo IDR, bonus Rp1.000 akun baru) | [panggil.net](https://panggil.net/id/) | ✅ Active | 24 Dec 2026 |
 | P-204 | OpenDesign | ✅ | ✅ | $8/mo (Go, up to $220 credits) | [open-design.ai](https://open-design.ai/) | ✅ Active | 24 Dec 2026 |
 | P-205 | Zro | ✅ | ✅ | $5 (usage pack) / $20/mo (Pro) | [zro.moonmath.ai](https://zro.moonmath.ai/) | ✅ Active | 24 Dec 2026 |
+| P-206 | HydraLabs | ✅ | ❌ | $0 (prepaid credits, incl. XMR top up) | [hydralabs.ai](https://www.hydralabs.ai/) | ✅ Active | 25 Dec 2026 |
 
 ---
 
@@ -228,4 +229,4 @@
 
 ---
 
-*Total: 203 Providers*
+*Total: 204 Providers*
