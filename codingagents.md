@@ -84,7 +84,9 @@
 | CA-072 | BraveBot | [github.com/brave/bravebot](https://github.com/brave/bravebot) | ✅ Active | 21 Dec 2026 |
 | CA-073 | n8n Werk | [github.com/n8n-io/werk](https://github.com/n8n-io/werk) | ✅ Active | 21 Dec 2026 |
 | CA-074 | Metaphor | [withmetaphor.com](https://withmetaphor.com/) | ✅ Active | 22 Dec 2026 |
+| CA-075 | Kodo (OpenKodo) | [github.com/OpenKodo/kodo](https://github.com/OpenKodo/kodo) | ✅ Active | 28 Dec 2026 |
+| CA-076 | Step Code | [platform.stepfun.ai](https://platform.stepfun.ai/step-code) | ✅ Active | 28 Dec 2026 |
 
 ---
 
-*Total: 74 Coding Agents*
+*Total: 76 Coding Agents*
