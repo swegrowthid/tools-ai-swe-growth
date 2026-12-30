@@ -13,7 +13,7 @@
 |----|---------------------|----------------|------|
 | P | Providers | 208 | [providers.md](providers.md) |
 | CA | Coding Agents | 108 | [codingagents.md](codingagents.md) |
-| ADE | AI Dev Environment | 127 | [ade.md](ade.md) |
+| ADE | AI Dev Environment | 128 | [ade.md](ade.md) |
 
 ---
 
