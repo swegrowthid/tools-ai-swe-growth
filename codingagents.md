@@ -86,7 +86,39 @@
 | CA-074 | Metaphor | [withmetaphor.com](https://withmetaphor.com/) | ✅ Active | 22 Dec 2026 |
 | CA-075 | Kodo (OpenKodo) | [github.com/OpenKodo/kodo](https://github.com/OpenKodo/kodo) | ✅ Active | 28 Dec 2026 |
 | CA-076 | Step Code | [platform.stepfun.ai](https://platform.stepfun.ai/step-code) | ✅ Active | 28 Dec 2026 |
+| CA-077 | Codex | [openai.com/codex](https://openai.com/codex/) | ✅ Active | 30 Dec 2026 |
+| CA-078 | Grok Build | [grok.com/product/build](https://grok.com/product/build) | ✅ Active | 30 Dec 2026 |
+| CA-079 | Qwen Code | [github.com/QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | ✅ Active | 30 Dec 2026 |
+| CA-080 | Antigravity CLI | [antigravity.google](https://antigravity.google/) | ✅ Active | 30 Dec 2026 |
+| CA-081 | Mistral Vibe | [mistral.ai/products/vibe](https://mistral.ai/products/vibe/) | ✅ Active | 30 Dec 2026 |
+| CA-082 | Cline | [cline.bot](https://cline.bot/) | ✅ Active | 30 Dec 2026 |
+| CA-083 | OpenClaw | [openclaw.ai](https://openclaw.ai/) | ✅ Active | 30 Dec 2026 |
+| CA-084 | Hermes Agent | [hermesagent.com](https://hermesagent.com/) | ✅ Active | 30 Dec 2026 |
+| CA-085 | OpenHands | [openhands.dev](https://www.openhands.dev/) | ✅ Active | 30 Dec 2026 |
+| CA-086 | Bionic (LM Studio) | [lmstudio.ai](https://lmstudio.ai/) | ✅ Active | 30 Dec 2026 |
+| CA-087 | Gemini CLI | [github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | ✅ Active | 30 Dec 2026 |
+| CA-088 | mini-swe-agent | [github.com/SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | ✅ Active | 30 Dec 2026 |
+| CA-089 | RLM | [github.com/alexzhang13/rlm](https://github.com/alexzhang13/rlm) | ✅ Active | 30 Dec 2026 |
+| CA-090 | FreeHand | [github.com/microsoft/freehand](https://github.com/microsoft/freehand) | ✅ Active | 30 Dec 2026 |
+| CA-091 | Oppi | [github.com/huggingface/oppi](https://github.com/huggingface/oppi) | ✅ Active | 30 Dec 2026 |
+| CA-092 | Clippi | [github.com/rodrigonso/clippi](https://github.com/rodrigonso/clippi) | ✅ Active | 30 Dec 2026 |
+| CA-093 | Maki | [github.com/tontinton/maki](https://github.com/tontinton/maki) | ✅ Active | 30 Dec 2026 |
+| CA-094 | Nola | [github.com/stuartofmine/Nola](https://github.com/stuartofmine/Nola) | ✅ Active | 30 Dec 2026 |
+| CA-095 | Domyn Agents | [github.com/DomynAI/domyn-agents](https://github.com/DomynAI/domyn-agents) | ✅ Active | 30 Dec 2026 |
+| CA-096 | Marionette | [github.com/professorpalmer/marionette](https://github.com/professorpalmer/marionette) | ✅ Active | 30 Dec 2026 |
+| CA-097 | PiG (Pi in Go) | [github.com/Pi-in-Go/PiG](https://github.com/Pi-in-Go/PiG) | ✅ Active | 30 Dec 2026 |
+| CA-098 | Agent Zero Lite | [github.com/agent0ai/a0lite](https://github.com/agent0ai/a0lite) | ✅ Active | 30 Dec 2026 |
+| CA-099 | Row-Bot | [github.com/siddsachar/row-bot](https://github.com/siddsachar/row-bot) | ✅ Active | 30 Dec 2026 |
+| CA-100 | Yohaku | [github.com/veerupandey/yohaku](https://github.com/veerupandey/yohaku) | ✅ Active | 30 Dec 2026 |
+| CA-101 | Kilo Code | [github.com/Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | ✅ Active | 30 Dec 2026 |
+| CA-102 | AReaL-Harness | [github.com/areal-project/AReaL-Harness](https://github.com/areal-project/AReaL-Harness) | ✅ Active | 30 Dec 2026 |
+| CA-103 | VT Code | [github.com/vinhnx/vtcode](https://github.com/vinhnx/vtcode) | ✅ Active | 30 Dec 2026 |
+| CA-104 | CodeAF | [github.com/Agent-Field/CodeAF](https://github.com/Agent-Field/CodeAF) | ✅ Active | 30 Dec 2026 |
+| CA-105 | dcode (Deep Agents Code) | [github.com/langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | ✅ Active | 30 Dec 2026 |
+| CA-106 | möbius | [github.com/citizenhicks/mobius](https://github.com/citizenhicks/mobius) | ✅ Active | 30 Dec 2026 |
+| CA-107 | Pine | [github.com/pmndre/pine](https://github.com/pmndre/pine) | ✅ Active | 30 Dec 2026 |
+| CA-108 | Swival | [github.com/Swival/swival](https://github.com/Swival/swival) | ✅ Active | 30 Dec 2026 |
 
 ---
 
-*Total: 76 Coding Agents*
+*Total: 108 Coding Agents*
