@@ -46,7 +46,15 @@
 | PA-034 | lettabot | [github.com/letta-ai/lettabot](https://github.com/letta-ai/lettabot) | ✅ Active | 01 Jan 2027 |
 | PA-035 | Sai (Simular) | [sai.work](https://www.sai.work/) | ✅ Active | 01 Jan 2027 |
 | PA-036 | Nouride | [nouride.com](https://nouride.com/) | ✅ Active | 01 Jan 2027 |
+| PA-037 | Grok Bot | [grok.com/product/bot](https://grok.com/product/bot) | ✅ Active | 01 Jan 2027 |
+| PA-038 | Hermes Agent | [hermesagent.com/personal-ai-agent](https://hermesagent.com/personal-ai-agent) | ✅ Active | 01 Jan 2027 |
+| PA-039 | Gemini Agent | [gemini.google/overview/agent](https://gemini.google/overview/agent/) | ✅ Active | 01 Jan 2027 |
+| PA-040 | ChatGPT Agent | [openai.com/index/introducing-chatgpt-agent](https://openai.com/index/introducing-chatgpt-agent/) | ✅ Active | 01 Jan 2027 |
+| PA-041 | Claude Duet | [claude.com/product/claude-duet](https://claude.com/product/claude-duet) | ✅ Active | 01 Jan 2027 |
+| PA-042 | Copilot Cowork | [microsoft.com/copilot/features/cowork](https://www.microsoft.com/en-us/copilot/features/cowork) | ✅ Active | 01 Jan 2027 |
+| PA-043 | Siri AI | [apple.com/apple-intelligence](https://www.apple.com/apple-intelligence/) | ✅ Active | 01 Jan 2027 |
+| PA-044 | Alexa+ | [amazon.com/AlexaPlus](https://www.amazon.com/AlexaPlus) | ✅ Active | 01 Jan 2027 |
 
 ---
 
-*Total: 36 Personal AI Agents*
+*Total: 44 Personal AI Agents*
