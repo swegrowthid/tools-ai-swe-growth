@@ -214,6 +214,13 @@
 | P-204 | OpenDesign | ✅ | ✅ | $8/mo (Go, up to $220 credits) | [open-design.ai](https://open-design.ai/) | ✅ Active | 24 Dec 2026 |
 | P-205 | Zro | ✅ | ✅ | $5 (usage pack) / $20/mo (Pro) | [zro.moonmath.ai](https://zro.moonmath.ai/) | ✅ Active | 24 Dec 2026 |
 | P-206 | HydraLabs | ✅ | ❌ | $0 (prepaid credits, incl. XMR top up) | [hydralabs.ai](https://www.hydralabs.ai/) | ✅ Active | 25 Dec 2026 |
+| P-207 | RouterPlus | ✅ | ✅ | $0 (prepaid credits) / $5/mo (DeepSeek Pass) | [routerplus.com](https://routerplus.com/) | ✅ Active | 26 Dec 2026 |
+| P-208 | Engy | ✅ | ❌ | $0 (pay-as-you-go) | [engy.ai](https://engy.ai/) | ✅ Active | 29 Dec 2026 |
+| P-209 | Bypassed | ✅ | ❌ | $10 (min card top up) | [bypassed.sh](https://bypassed.sh/) | ✅ Active | 29 Dec 2026 |
+| P-210 | Boundless | ✅ | ✅ | $10 (min top up) / $19/mo (Starter) | [boundless.network](https://boundless.network/) | ✅ Active | 29 Dec 2026 |
+| P-211 | Zalmir | ✅ | ❌ | $0 (prepaid credits, no subscription) | [zalmir.ai](https://zalmir.ai/) | ✅ Active | 01 Jan 2027 |
+| P-212 | CrowLLM | ✅ | ❌ | $5 (Starter pass, $25 credit, 1 month) | [crowllm.com](https://crowllm.com/) | ✅ Active | 01 Jan 2027 |
+| P-213 | Kunavo | ✅ | ❌ | $10 (min top up, USD) | [kunavo.com](https://kunavo.com/id/docs/quickstart) | ✅ Active | 29 Dec 2026 |
 
 ---
 
@@ -229,4 +236,4 @@
 
 ---
 
-*Total: 204 Providers*
+*Total: 211 Providers*
