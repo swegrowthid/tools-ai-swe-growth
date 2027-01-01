@@ -45,7 +45,8 @@
 | PA-033 | Picobot | [github.com/louisho5/picobot](https://github.com/louisho5/picobot) | ✅ Active | 01 Jan 2027 |
 | PA-034 | lettabot | [github.com/letta-ai/lettabot](https://github.com/letta-ai/lettabot) | ✅ Active | 01 Jan 2027 |
 | PA-035 | Sai (Simular) | [sai.work](https://www.sai.work/) | ✅ Active | 01 Jan 2027 |
+| PA-036 | Nouride | [nouride.com](https://nouride.com/) | ✅ Active | 01 Jan 2027 |
 
 ---
 
-*Total: 35 Personal AI Agents*
+*Total: 36 Personal AI Agents*
