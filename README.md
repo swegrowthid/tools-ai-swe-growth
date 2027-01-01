@@ -11,7 +11,7 @@
 
 | ID | Category / Kategori | Count / Jumlah | Link |
 |----|---------------------|----------------|------|
-| P | Providers | 210 | [providers.md](providers.md) |
+| P | Providers | 211 | [providers.md](providers.md) |
 | CA | Coding Agents | 108 | [codingagents.md](codingagents.md) |
 | ADE | AI Dev Environment | 127 | [ade.md](ade.md) |
 
