@@ -54,7 +54,19 @@
 | PA-042 | Copilot Cowork | [microsoft.com/copilot/features/cowork](https://www.microsoft.com/en-us/copilot/features/cowork) | ✅ Active | 01 Jan 2027 |
 | PA-043 | Siri AI | [apple.com/apple-intelligence](https://www.apple.com/apple-intelligence/) | ✅ Active | 01 Jan 2027 |
 | PA-044 | Alexa+ | [amazon.com/AlexaPlus](https://www.amazon.com/AlexaPlus) | ✅ Active | 01 Jan 2027 |
+| PA-045 | OpenBot (CopilotKit) | [open.bot](https://open.bot/) | ✅ Active | 01 Jan 2027 |
+| PA-046 | OpenBot (openbot-hub) | [openbot.run](https://openbot.run/) | ✅ Active | 01 Jan 2027 |
+| PA-047 | MausBot | [mausbot.com](https://mausbot.com/) | ✅ Active | 01 Jan 2027 |
+| PA-048 | mouse | [usemouse.ai](https://usemouse.ai/) | ✅ Active | 01 Jan 2027 |
+| PA-049 | Ulaq | [ulaq.bot](https://ulaq.bot/) | ✅ Active | 01 Jan 2027 |
+| PA-050 | Rakazo | [rakazo.com](https://rakazo.com/) | ✅ Active | 01 Jan 2027 |
+| PA-051 | Casama AI | [casama.ai](https://casama.ai/) | ✅ Active | 01 Jan 2027 |
+| PA-052 | AppuBot | [appu.bot](https://appu.bot/) | ✅ Active | 01 Jan 2027 |
+| PA-053 | OpenHuman | [tinyhumans.ai/openhuman](https://tinyhumans.ai/openhuman) | ✅ Active | 01 Jan 2027 |
+| PA-054 | OpenAI dots | [chatgpt.com/dots](https://chatgpt.com/dots/) | ✅ Active | 01 Jan 2027 |
+| PA-055 | Claude Cowork | [claude.com/product/cowork](https://claude.com/product/cowork) | ✅ Active | 01 Jan 2027 |
+| PA-056 | Perplexity Computer | [perplexity.ai/hub/products/computer](https://www.perplexity.ai/hub/products/computer) | ✅ Active | 01 Jan 2027 |
 
 ---
 
-*Total: 44 Personal AI Agents*
+*Total: 56 Personal AI Agents*
