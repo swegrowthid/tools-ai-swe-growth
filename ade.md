@@ -140,4 +140,8 @@
 
 ---
 
-*Total: 127 ADE*
+| ADE-128 | Alook | Open-source (Apache-2.0) shared workspace for human-to-human, human-to-agent, and agent-to-agent collaboration across servers, channels, threads, forums, and DMs, Connects local coding agents (Claude Code, Codex, Cursor, OpenCode) via local daemon using your own CLI subscriptions (zero token markup), Persistent agent identities with inboxes and @mention handoffs, Native Tauri desktop app (~7 MB), Self-host locally with SQLite (npx @alook/app onboard) plus Web & Mobile, macOS/Windows/Linux | [alook.ai](https://alook.ai/) | ✅ Active | 25 Dec 2026 |
+
+---
+
+*Total: 128 ADE*
