@@ -219,7 +219,8 @@
 | P-209 | Bypassed | ✅ | ❌ | $10 (min card top up) | [bypassed.sh](https://bypassed.sh/) | ✅ Active | 29 Dec 2026 |
 | P-210 | Boundless | ✅ | ✅ | $10 (min top up) / $19/mo (Starter) | [boundless.network](https://boundless.network/) | ✅ Active | 29 Dec 2026 |
 | P-211 | Zalmir | ✅ | ❌ | $0 (prepaid credits, no subscription) | [zalmir.ai](https://zalmir.ai/) | ✅ Active | 01 Jan 2027 |
-| P-212 | Kunavo | ✅ | ❌ | $10 (min top up, USD) | [kunavo.com](https://kunavo.com/id/docs/quickstart) | ✅ Active | 29 Dec 2026 |
+| P-212 | CrowLLM | ✅ | ❌ | $5 (Starter pass, $25 credit, 1 month) | [crowllm.com](https://crowllm.com/) | ✅ Active | 01 Jan 2027 |
+| P-213 | Kunavo | ✅ | ❌ | $10 (min top up, USD) | [kunavo.com](https://kunavo.com/id/docs/quickstart) | ✅ Active | 29 Dec 2026 |
 
 ---
 
@@ -235,4 +236,4 @@
 
 ---
 
-*Total: 210 Providers*
+*Total: 211 Providers*
