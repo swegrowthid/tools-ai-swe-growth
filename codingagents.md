@@ -2,7 +2,7 @@
 
 > Database AI coding agents dan assistants untuk software development
 
-**Kembali ke:** [Home](README.md) | [Providers](providers.md) | [ADE](ade.md)
+**Kembali ke:** [Home](README.md) | [Providers](providers.md) | [ADE](ade.md) | [Personal AI Agents](personalagents.md)
 
 ---
 

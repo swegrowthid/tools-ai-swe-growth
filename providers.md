@@ -2,7 +2,7 @@
 
 > Database AI providers beserta informasi pricing dan status
 
-**Kembali ke:** [Home](README.md) | [Coding Agents](codingagents.md) | [ADE](ade.md)
+**Kembali ke:** [Home](README.md) | [Coding Agents](codingagents.md) | [ADE](ade.md) | [Personal AI Agents](personalagents.md)
 
 ---
 

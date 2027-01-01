@@ -1,0 +1,51 @@
+# 🤖 Personal AI Agents
+
+> Database AI agents personal untuk individu: asisten yang berjalan di perangkat/chat app kamu, mengingat konteks, dan mengerjakan tugas sehari-hari (email, kalender, riset, booking, automation) dengan persetujuan kamu. Bukan coding agent khusus software engineering (lihat Coding Agents), bukan workspace orkestrasi coding agents (lihat ADE), dan bukan gateway/API provider model (lihat Providers).
+
+**Kembali ke:** [Home](README.md) | [Providers](providers.md) | [Coding Agents](codingagents.md) | [ADE](ade.md)
+
+---
+
+## 📋 Daftar Personal AI Agents
+
+| ID | Tool | Website | Status | Updated |
+|----|------|---------|--------|---------|
+| PA-001 | Meta Muse | [ai.meta.com/muse](https://ai.meta.com/muse/) | ✅ Active | 01 Jan 2027 |
+| PA-002 | Instinct | [instinct.com](https://instinct.com/) | ✅ Active | 01 Jan 2027 |
+| PA-003 | Poke | [poke.com](https://poke.com/) | ✅ Active | 01 Jan 2027 |
+| PA-004 | Martin | [trymartin.com](https://www.trymartin.com/) | ✅ Active | 01 Jan 2027 |
+| PA-005 | Hark | [hark.com](https://hark.com/) | ✅ Active | 01 Jan 2027 |
+| PA-006 | Manus | [manus.im](https://manus.im/) | ✅ Active | 01 Jan 2027 |
+| PA-007 | Lindy | [lindy.ai](https://www.lindy.ai/) | ✅ Active | 01 Jan 2027 |
+| PA-008 | Perplexity Comet | [perplexity.ai/comet](https://www.perplexity.ai/comet) | ✅ Active | 01 Jan 2027 |
+| PA-009 | Tab | [tab.bot](https://www.tab.bot/) | ✅ Active | 01 Jan 2027 |
+| PA-010 | Orbits | [tryorbits.com](https://tryorbits.com/) | ✅ Active | 01 Jan 2027 |
+| PA-011 | Pally | [pally.com](https://pally.com/) | ✅ Active | 01 Jan 2027 |
+| PA-012 | Comma | [comma.surf](https://comma.surf/) | ✅ Active | 01 Jan 2027 |
+| PA-013 | Toki | [toki.com](https://toki.com/) | ✅ Active | 01 Jan 2027 |
+| PA-014 | Jan | [jan.ai](https://www.jan.ai/) | ✅ Active | 01 Jan 2027 |
+| PA-015 | OpenWorker | [openworker.com](http://openworker.com) | ✅ Active | 01 Jan 2027 |
+| PA-016 | IronClaw | [ironclaw.com](https://www.ironclaw.com/) | ✅ Active | 01 Jan 2027 |
+| PA-017 | NanoClaw | [nanoclaw.dev](https://nanoclaw.dev) | ✅ Active | 01 Jan 2027 |
+| PA-018 | nanobot | [nanobot.wiki](https://nanobot.wiki) | ✅ Active | 01 Jan 2027 |
+| PA-019 | ZeroClaw | [zeroclaw.com](https://www.zeroclaw.com/) | ✅ Active | 01 Jan 2027 |
+| PA-020 | Moltis | [moltis.org](https://moltis.org) | ✅ Active | 01 Jan 2027 |
+| PA-021 | Khoj | [khoj.dev](https://khoj.dev/) | ✅ Active | 01 Jan 2027 |
+| PA-022 | Leon | [getleon.ai](https://getleon.ai) | ✅ Active | 01 Jan 2027 |
+| PA-023 | AstrBot | [astrbot.app](https://astrbot.app) | ✅ Active | 01 Jan 2027 |
+| PA-024 | LangBot | [langbot-app.github.io](https://space.langbot.app/cloud) | ✅ Active | 01 Jan 2027 |
+| PA-025 | Kazma | [kazma.ai](https://kazma.ai/) | ✅ Active | 01 Jan 2027 |
+| PA-026 | Janus | [github.com/thomasniebler/janus](https://github.com/thomasniebler/janus) | ✅ Active | 01 Jan 2027 |
+| PA-027 | AIfred Intelligence | [github.com/Peuqui/AIfred-Intelligence](https://github.com/Peuqui/AIfred-Intelligence) | ✅ Active | 01 Jan 2027 |
+| PA-028 | LobsterAI | [lobsterai.youdao.com](https://lobsterai.youdao.com/en) | ✅ Active | 01 Jan 2027 |
+| PA-029 | Octop | [octop.cloud](https://octop.cloud) | ✅ Active | 01 Jan 2027 |
+| PA-030 | PicoClaw | [picoclaw.io](https://picoclaw.io) | ✅ Active | 01 Jan 2027 |
+| PA-031 | TinyClaw | [github.com/tinyagi/tinyagi](https://github.com/tinyagi/tinyagi) | ✅ Active | 01 Jan 2027 |
+| PA-032 | Clawlet | [github.com/mosaxiv/clawlet](https://github.com/mosaxiv/clawlet/) | ✅ Active | 01 Jan 2027 |
+| PA-033 | Picobot | [github.com/louisho5/picobot](https://github.com/louisho5/picobot) | ✅ Active | 01 Jan 2027 |
+| PA-034 | lettabot | [github.com/letta-ai/lettabot](https://github.com/letta-ai/lettabot) | ✅ Active | 01 Jan 2027 |
+| PA-035 | Sai (Simular) | [sai.work](https://www.sai.work/) | ✅ Active | 01 Jan 2027 |
+
+---
+
+*Total: 35 Personal AI Agents*

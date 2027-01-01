@@ -2,7 +2,7 @@
 
 > Database IDE dan development environment dengan AI integration
 
-**Kembali ke:** [Home](README.md) | [Providers](providers.md) | [Coding Agents](codingagents.md)
+**Kembali ke:** [Home](README.md) | [Providers](providers.md) | [Coding Agents](codingagents.md) | [Personal AI Agents](personalagents.md)
 
 ---
 

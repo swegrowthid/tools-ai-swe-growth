@@ -14,6 +14,7 @@
 | P | Providers | 211 | [providers.md](providers.md) |
 | CA | Coding Agents | 108 | [codingagents.md](codingagents.md) |
 | ADE | AI Dev Environment | 129 | [ade.md](ade.md) |
+| PA | Personal AI Agents | 35 | [personalagents.md](personalagents.md) |
 
 ---
 
@@ -28,11 +29,12 @@ You can contribute from anywhere in the world. You do not need to speak Indonesi
 - [All Providers](providers.md#-daftar-providers)
 - [All Coding Agents](codingagents.md#-daftar-coding-agents)
 - [All ADE](ade.md#-daftar-ade)
+- [All Personal AI Agents](personalagents.md#-daftar-personal-ai-agents)
 
 ### How to contribute
 
 1. Fork this repository.
-2. Pick one list: `providers.md`, `codingagents.md`, or `ade.md`.
+2. Pick one list: `providers.md`, `codingagents.md`, `ade.md`, or `personalagents.md`.
 3. Read the last row of the list. Note the last ID.
 4. Add one new row at the end of the table. Use the next ID.
 5. Update the total at the end of the file. Update the count in this README.
@@ -67,11 +69,12 @@ Kamu dapat berkontribusi dari mana saja. Kamu tidak perlu bisa Bahasa Inggris.
 - [Semua Providers](providers.md#-daftar-providers)
 - [Semua Coding Agents](codingagents.md#-daftar-coding-agents)
 - [Semua ADE](ade.md#-daftar-ade)
+- [Semua Personal AI Agents](personalagents.md#-daftar-personal-ai-agents)
 
 ### Cara berkontribusi
 
 1. Fork repository ini.
-2. Pilih satu daftar: `providers.md`, `codingagents.md`, atau `ade.md`.
+2. Pilih satu daftar: `providers.md`, `codingagents.md`, `ade.md`, atau `personalagents.md`.
 3. Baca baris terakhir pada daftar. Catat ID terakhir.
 4. Tambahkan satu baris baru di akhir tabel. Gunakan ID berikutnya.
 5. Perbarui total di akhir file. Perbarui jumlah di README ini.
@@ -94,4 +97,4 @@ Aturan:
 
 ---
 
-*Last Update / Pembaruan Terakhir: 01 January 2027, 13:52 WIB (GMT+7)*
+*Last Update / Pembaruan Terakhir: 01 January 2027, 21:38 WIB (GMT+7)*
