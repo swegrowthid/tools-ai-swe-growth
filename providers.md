@@ -141,7 +141,7 @@
 | P-131 | HolverAI | ✅ | ❌ | $0 (pay-as-you-go) | [holver.id](https://holver.id/) | ✅ Active | 14 Sep 2026 |
 | P-132 | Unorouter | ✅ | ❌ | $0 (pay-as-you-go) | [unorouter.com](https://unorouter.com/) | ✅ Active | 14 Sep 2026 |
 | P-133 | UNIKEY | ✅ | ❌ | $0 (pay-as-you-go) | [getunikey.ai](https://getunikey.ai/) | ✅ Active | 14 Sep 2026 |
-| P-134 | Infron | ✅ | ❌ | $0 (free tier) | [infron.ai](https://infron.ai/) | ✅ Active | 14 Sep 2026 |
+| P-134 | Infron | ✅ | ❌ | $0 for `:free` models (requires $5 team balance) | [infron.ai](https://infron.ai/) | ✅ Active | 02 Jan 2027 |
 | P-135 | Experiential Labs | ✅ | ❌ | $0 (free tier) | [experientiallabs.ai](https://experientiallabs.ai/) | ✅ Active | 14 Sep 2026 |
 | P-136 | Kie AI | ✅ | ❌ | $0 (pay-as-you-go) | [kie.ai](https://kie.ai/) | ✅ Active | 14 Sep 2026 |
 | P-137 | Agent Router | ✅ | ❌ | $0 (free tier) | [agentrouter.org](https://agentrouter.org/) | ✅ Active | 14 Sep 2026 |
